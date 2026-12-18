@@ -102,6 +102,7 @@ function AlbumsPage() {
               genre={album.genre}
               releaseDate={album.releaseDate}
               coverUrl={album.coverUrl}
+              id={album._id}
               key={album._id}
               deleteAlbum={() => deleteHandler(index)}
             />

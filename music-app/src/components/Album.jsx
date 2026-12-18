@@ -8,6 +8,7 @@ import Grid from '@mui/material/Grid';
 import Typography from '@mui/material/Typography';
 import Chip from '@mui/material/Chip';
 import Box from '@mui/material/Box';
+import { Link } from "react-router";
 
 const Album = (props) => {
 
@@ -71,6 +72,15 @@ const Album = (props) => {
                         padding: '20px'
                     }}
                 >
+                    <Button
+                        variant="contained"
+                        size="small"
+                        component={Link}
+                        to={`/albums/${props.id}`}
+                        sx={{ mr: 1 }}
+                    >
+                        Details
+                    </Button>
                     <Button
                         variant="contained"
                         size="small"

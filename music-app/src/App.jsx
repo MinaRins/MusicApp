@@ -5,6 +5,7 @@ import SignupPage from "./pages/signupPage";
 import AlbumsPage from "./pages/albumsPage";
 import StartPage from "./pages/startPage";
 import ProfilePage from "./pages/profilePage";
+import AlbumDetailsPage from "./pages/albumDetailsPage";
 import AuthContextProvider from "./contexts/authContext";
 import ProtectedRoutes from "./protectedRoutes";
 import './App.css';
@@ -21,6 +22,7 @@ const App = () => {
           <Route path="/profile" element={< ProfilePage />} />
           <Route element={<ProtectedRoutes />}>
             <Route path="/albums" element={< AlbumsPage />} />
+            <Route path="/albums/:id" element={< AlbumDetailsPage />} />
           </Route>
           <Route path="*" element={<Navigate to="/" />} />
         </Routes>
